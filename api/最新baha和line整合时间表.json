@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19 05:26",
-  "total": 88,
+  "updated": "2026-12-20 04:43",
+  "total": 87,
   "schedule": {
     "週一": [
       {
@@ -363,10 +363,6 @@
         "source": "linetv",
         "start_date": "2026/07/04",
         "is_premiere": true
-      },
-      {
-        "time": "21:30",
-        "name": "野生的大魔王出現了！"
       },
       {
         "time": "23:00",
